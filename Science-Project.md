@@ -1,8 +1,14 @@
 # Science Project
 
 ### Likes
-* First One
-* Second One
+* Drawing
+* Psychology
+* Investigation
+* Music
 
 ### Dislike
 
+* Corruption
+* Public Speaking
+* Tornadoes
+* Sharks
